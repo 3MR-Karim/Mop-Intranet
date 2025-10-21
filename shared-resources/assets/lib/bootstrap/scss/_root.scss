@@ -1,0 +1,42 @@
+body[data-bs-theme="light"] {
+  --bs-body-bg: #f8f9fa;
+  --bs-body-color: #212529;
+  --bs-card-bg: #ffffff;
+  --bs-card-color: #212529;
+  --bs-navbar-bg: #ffffff;
+  --bs-navbar-color: #212529;
+}
+
+body[data-bs-theme="dark"] {
+  --bs-body-bg: #121212;
+  --bs-body-color: #e9ecef;
+  --bs-card-bg: #1e1e1e;
+  --bs-card-color: #f8f9fa;
+  --bs-navbar-bg: #1e1e1e;
+  --bs-navbar-color: #f8f9fa;
+}
+
+body {
+  background-color: var(--bs-body-bg);
+  color: var(--bs-body-color);
+}
+
+.navbar {
+  background-color: var(--bs-navbar-bg) !important;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: var(--bs-navbar-color) !important;
+}
+
+.card {
+  background-color: var(--bs-card-bg);
+  color: var(--bs-card-color);
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.theme-btn {
+  margin-left: auto;
+}

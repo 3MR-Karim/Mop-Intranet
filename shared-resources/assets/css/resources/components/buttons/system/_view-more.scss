@@ -1,0 +1,27 @@
+.btn-view {
+  color: var(--dl-default);
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  line-height: 24px !important;
+  text-decoration: none !important;
+  text-transform: capitalize;
+  padding: 0;
+}
+
+.rtl {
+  .btn-view {
+    gap: 10px;
+    img {
+      order: 1;
+      transform: rotateY(180deg);
+    }
+    i {
+      transform: rotateY(180deg);
+    }
+  }
+
+  .btn-view {
+    flex-direction: row;
+    align-items: center;
+  }
+}

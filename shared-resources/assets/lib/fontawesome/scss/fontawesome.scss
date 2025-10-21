@@ -1,0 +1,36 @@
+/*!
+ * Font Awesome Pro 6.5.2 by @fontawesome - https://fontawesome.com
+ * License - https://fontawesome.com/license (Commercial License)
+ * Copyright 2024 Fonticons, Inc.
+ */
+// Font Awesome core compile (Web Fonts-based)
+// -------------------------
+
+@import 'functions';
+@import 'variables';
+@import 'mixins';
+@import 'core';
+@import 'sizing';
+@import 'fixed-width';
+@import 'list';
+@import 'bordered-pulled';
+@import 'animated';
+@import 'rotated-flipped';
+@import 'stacked';
+@import 'icons';
+@import 'screen-reader';
+
+
+
+
+@import 'brands.scss';
+@import 'duotone.scss';
+@import 'light.scss';
+@import 'regular.scss';
+@import 'sharp-light.scss';
+@import 'sharp-regular.scss';
+@import 'sharp-solid.scss';
+@import 'sharp-thin.scss';
+@import 'solid.scss';
+@import 'thin.scss';
+@import 'v4-shims.scss';

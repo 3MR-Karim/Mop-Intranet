@@ -1,0 +1,133 @@
+#knowledge-tab {
+    margin-top: 31px;
+
+    .title {
+        margin-bottom: 16px !important;
+        color: #2D2D2D;
+        font-family: Poppins;
+        font-weight: 500;
+        font-style: Medium;
+        font-size: 24px;
+        leading-trim: NONE;
+        line-height: 100%;
+        letter-spacing: 0%;
+        vertical-align: middle;
+
+    }
+
+
+    .dl-card {
+
+        .card {
+            border-radius: 16px;
+
+            background: #FFFFFF !important;
+            box-shadow: 0px 0px 5px 0px #88A5BF33 !important;
+
+            padding: 16px 24px 28px 30px !important;
+            position: relative !important;
+
+            &::after {
+                content: "";
+                position: absolute;
+                inset-inline-end: 24px;
+                width: 24px;
+                height: 24px;
+
+                inset-block-start: 16px;
+                background-image: url("../images/icons/More-horizontal.svg");
+            }
+        }
+
+        .card-wrapper {
+            display: flex;
+            margin-bottom: 33px;
+            flex-direction: row;
+            column-gap: 12px;
+
+            .card-body {
+
+                row-gap: 2px;
+
+                .card-title {
+                    color: #101828;
+                    font-family: Lato;
+                    font-weight: 500;
+                    font-size: 16px;
+                    leading-trim: NONE;
+                    line-height: 18px;
+                    letter-spacing: 0%;
+                }
+
+                .card-date {
+                    color: #909FBA;
+                    font-family: Poppins;
+                    font-weight: 400;
+                    font-size: 14px;
+                    leading-trim: NONE;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+
+                }
+            }
+        }
+
+    }
+
+    .dl-box {
+
+        display: flex;
+        column-gap: 38px;
+
+        .card-title {
+            font-family: Poppins;
+            font-weight: 400;
+            font-size: 14px;
+            leading-trim: NONE;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #909FBA;
+            margin-bottom: 11px;
+
+
+        }
+
+        .box-shared {
+            .number-user {
+                background-color: #E8DEF4;
+                padding: 7px 8px;
+                font-family: Poppins;
+                font-weight: 600;
+                font-size: 14px;
+                leading-trim: NONE;
+                line-height: 29px;
+                letter-spacing: 0%;
+                vertical-align: middle;
+                border-radius: 12px;
+                color: #772ED3;
+
+            }
+        }
+
+        .box-files {
+            .number-knowlge {
+                background-color: #E8DEF4;
+                padding: 9px 22px !important;
+                font-family: Poppins;
+                font-weight: 600;
+                font-size: 14px;
+                border-radius: 10px;
+                leading-trim: NONE;
+                line-height: 29px;
+                letter-spacing: 0%;
+                vertical-align: middle;
+
+                color: #772ED3;
+
+            }
+
+
+        }
+    }
+
+}

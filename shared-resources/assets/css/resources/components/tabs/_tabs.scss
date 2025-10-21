@@ -1,0 +1,42 @@
+.#{$variable-prefix}tabs {
+  transform: translateY(100px);
+
+  .tab-content {
+    margin-block-start: 20px;
+  }
+
+  .nav {
+    &.nav-tabs {
+      border-bottom: 1px solid #BAC8E2;
+
+      .nav-item {
+        display: flex;
+        flex-direction: row;
+
+        .nav-link {
+          position: relative;
+          color: #909FBA;
+          display: inline-block;
+          padding-inline: 0 30px;
+          margin-bottom: -1px; // ✅ يخلي العنصر يلمس الخط السفلي
+          @include font(14px, 600, "", 164%);
+
+          &.active {
+            color: #000;
+
+            &::after {
+              content: "";
+              position: absolute;
+              bottom: -2px;
+              left: 0;
+              width: 100%;
+              height: 3px;
+              background: #000;
+              border-radius: 10px;
+            }
+          }
+        }
+      }
+    }
+  }
+}

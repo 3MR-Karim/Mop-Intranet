@@ -1,0 +1,124 @@
+.page {
+
+
+
+    .announcement {
+        .container {
+            margin-inline-start: 81px !important;
+            padding: 0;
+        }
+
+        position: relative !important;
+        width: 100%;
+
+        .dl-slider {
+            position: relative !important;
+
+            .owl-carousel {
+
+                &.owl-carousel-1 {
+                    position: relative;
+
+                    .item {
+                        height: 566px;
+
+                        img {
+                            width: 100%;
+                            object-fit: cover;
+                            height: 100%;
+                            position: absolute;
+                            inset: 0;
+
+                        }
+
+
+                    }
+
+                    .owl-nav {
+                        position: absolute !important;
+                        top: calc(70% - 38px) !important;
+                        inset-inline-start: 81px;
+
+                        button {
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            width: 38px !important;
+                            height: 38px !important;
+                            border-radius: 50% !important;
+                            opacity: 0.5 !important;
+                            transition: 0.3s;
+
+                            // لما المستخدم يضغط أو يقف عليه
+                            &:hover,
+                            &:active {
+                                opacity: 1 !important;
+                                background-color: #fff;
+                            }
+
+                            &.owl-next {
+                                margin-inline-start: calc(38px + 22px);
+                            }
+                        }
+                    }
+
+                }
+            }
+
+        }
+
+        .dl-card {
+
+            .card {
+
+                margin-top: 98px;
+
+                .card-body {
+                    padding-inline-start: 0;
+
+                    .card-title {
+                        color: var(--dl-white);
+                        max-width: 555px;
+                        margin-block-end: clamp(8px, 4vw, 23px);
+                        @include font(58px, 700, "", 121%);
+                        @include line-clamp(2);
+                    }
+
+                    .card-text {
+                        color: var(--dl-white);
+
+                        max-width: 539px;
+                        @include font(16px, 500, "", 180%);
+                        @include line-clamp(2);
+                        margin-block-end: clamp(10px, 2vw, 20px);
+
+
+
+                    }
+                }
+
+            }
+
+        }
+    }
+
+
+}
+
+
+.col-1,
+.col-11,
+.container-fluid,
+.row {
+
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+
+.card {
+
+    box-shadow: none !important;
+
+
+}

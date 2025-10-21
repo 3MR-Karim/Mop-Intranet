@@ -1,0 +1,168 @@
+.btn-more {
+    transition: all;
+
+    &.btn-more-1 {
+        background-color: var(--dl-white) !important;
+        color: var(--dl-black) !important;
+        box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.12) !important;
+        padding: 8px 25px !important;
+        border-radius: 40px !important;
+        font-weight: 700 !important;
+        font-size: 16px !important;
+        line-height: 24px !important;
+
+        &:hover {
+            background-color: var(--dl-default) !important;
+            color: var(--dl-white) !important;
+
+            & img {
+                filter: brightness(0) invert(1);
+            }
+        }
+    }
+
+    &.btn-more-2 {
+        background-color: var(--dl-white) !important;
+        color: var(--dl-black) !important;
+        box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.12) !important;
+        padding: 8px 40px !important;
+        border-radius: 40px !important;
+        font-weight: 600 !important;
+        font-size: 18px !important;
+        line-height: 24px !important;
+
+        &:hover {
+            background-color: var(--dl-default) !important;
+            color: var(--dl-white) !important;
+        }
+    }
+
+    &.btn-more-3 {
+        background-color: var(--dl-default) !important;
+        color: var(--dl-white) !important;
+        box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.12) !important;
+        padding: 16px 24px !important;
+        border-radius: 16px !important;
+        @include font(18px, 600, "", 24px);
+
+        &:hover {
+            background-color: var(--dl-white) !important;
+            color: var(--dl-default) !important;
+        }
+    }
+
+    &.btn-more-4 {
+        background-color: var(--dl-white) !important;
+        color: var(--dl-black) !important;
+        box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.12) !important;
+        padding: 10px 25px !important;
+        border-radius: 15px !important;
+        @include font(16px, 600, "", 100%);
+
+        &:hover {
+            background-color: var(--dl-default) !important;
+            color: var(--dl-white) !important;
+        }
+    }
+
+    &.btn-more-5 {
+        background-color: var(--dl-white) !important;
+        color: var(--dl-black) !important;
+        box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.12) !important;
+        padding: 10px 20px !important;
+        border-radius: 40px !important;
+        @include font(16px, 700, "", 24px);
+
+        &:hover {
+            background-color: var(--dl-default) !important;
+            color: var(--dl-white) !important;
+        }
+    }
+}
+
+.business-opportunities-1,
+.blogs-1 {
+    & .btn-more {
+        background-color: var(--dl-white) !important;
+        color: var(--dl-black) !important;
+        box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.12) !important;
+        padding: 8px 25px !important;
+        border-radius: 40px !important;
+        font-weight: 700 !important;
+        font-size: 16px !important;
+        line-height: 24px !important;
+
+        &:hover {
+            background-color: var(--dl-default) !important;
+            color: var(--dl-white) !important;
+        }
+    }
+}
+
+.blogs-2 {
+    & .btn-more {
+        background-color: var(--dl-white) !important;
+        color: var(--dl-black) !important;
+        box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.12) !important;
+        padding: 8px 40px !important;
+        border-radius: 40px !important;
+        font-weight: 600 !important;
+        font-size: 18px !important;
+        line-height: 24px !important;
+
+        &:hover {
+            background-color: var(--dl-default) !important;
+            color: var(--dl-white) !important;
+        }
+    }
+}
+
+.blogs-3,
+.financial-reports-3 {
+    & .btn-more {
+        background-color: var(--dl-default) !important;
+        color: var(--dl-white) !important;
+        box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.12) !important;
+        padding: 16px 24px !important;
+        border-radius: 16px !important;
+        @include font(18px, 600, "", 24px);
+
+        &:hover {
+            background-color: var(--dl-white) !important;
+            color: var(--dl-default) !important;
+        }
+    }
+}
+
+.blogs-4,
+.financial-reports-4 {
+    & .btn-more {
+        background-color: var(--dl-white) !important;
+        color: var(--dl-black) !important;
+        box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.12) !important;
+        padding: 10px 25px !important;
+        border-radius: 15px !important;
+        @include font(16px, 600, "", 100%);
+
+        &:hover {
+            background-color: var(--dl-default) !important;
+            color: var(--dl-white) !important;
+        }
+    }
+}
+
+.blogs-5 {
+    & .btn-more {
+        background-color: var(--dl-white) !important;
+        color: var(--dl-black) !important;
+        box-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.12) !important;
+        padding: 10px 20px !important;
+        border-radius: 40px !important;
+        @include font(16px, 700, "", 24px);
+
+        &:hover {
+            background-color: var(--dl-default) !important;
+            color: var(--dl-white) !important;
+        }
+    }
+}

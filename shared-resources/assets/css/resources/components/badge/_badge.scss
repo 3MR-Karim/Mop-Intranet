@@ -1,0 +1,81 @@
+.#{$variable-prefix}badge {
+
+  .badge {
+    margin-bottom: 13px;
+
+    &-title {
+      border-radius: 16px !important;
+      padding: 6px 14px !important;
+      @include font(16px, 600, "poppins", 29px);
+      color: var(--dl-white);
+      background-color: #772ed3;
+    }
+
+    &-pending {
+      background: #FBF4E4;
+      color: #FFB800;
+      padding: 4px;
+      font-family: Poppins;
+      font-weight: 500;
+      font-size: 12px;
+      border-radius: 20px;
+      leading-trim: NONE;
+      line-height: 18px;
+      letter-spacing: -2%;
+      text-align: center;
+
+    }
+
+    &-file {
+      border-radius: 14px;
+
+      padding: 10px;
+      box-shadow: 0px 2px 100px 0px #0000001A;
+      background: #E8DEF4;
+
+    }
+
+  }
+
+
+}
+
+
+
+
+
+.#{$variable-prefix}progress {
+  h6 {
+    margin-bottom: 6px;
+    color: #8A93A8;
+    font-family: Dubai;
+    font-weight: 500;
+    font-size: 12px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+
+  }
+
+  .progress {
+    height: 6px;
+    width: 217px;
+    border-radius: 12px;
+    background: #D8DEEC;
+
+
+    &-bar {
+      width: calc(100% / 4);
+      background: #772ED3;
+      border-radius: inherit;
+    }
+
+
+
+
+  }
+
+
+
+}

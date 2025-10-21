@@ -1,0 +1,187 @@
+#projects-tab {
+
+    .dl-title {
+        margin-bottom: 30px;
+
+        .title {
+            color: #212121;
+            margin-bottom: 8px;
+            font-family: Poppins;
+            font-weight: 600;
+            font-style: SemiBold;
+            font-size: 28px;
+            leading-trim: NONE;
+            line-height: 100%;
+            letter-spacing: 0%;
+            vertical-align: middle;
+
+        }
+
+        .text {
+            color: #5A5A65;
+            font-family: Poppins;
+            font-weight: 400;
+            font-size: 14px;
+            leading-trim: NONE;
+            line-height: 100%;
+            letter-spacing: 0.1px;
+            vertical-align: middle;
+        }
+    }
+
+    .dl-card {
+        .card {
+            padding: 17px 17px 27px 20px !important;
+            border-radius: 20px !important;
+            background: #FFFFFF !important;
+
+            display: flex;
+
+            .wrapper {
+                margin-bottom: 15px;
+                display: flex;
+                justify-content: space-between;
+
+                .card-body {
+                    display: flex;
+                    flex-direction: column;
+
+                    .card-title {
+                        color: #772ED3;
+                        font-family: Poppins;
+                        font-weight: 600;
+                        font-size: 14px;
+                        leading-trim: NONE;
+                        line-height: 29px;
+                        letter-spacing: 0%;
+                        vertical-align: middle;
+
+                    }
+
+                    .card-text {
+                        color: #333333;
+                        font-family: Poppins;
+                        font-weight: 700;
+                        font-size: 16px;
+                        leading-trim: NONE;
+                        line-height: 120%;
+                        letter-spacing: 0%;
+
+                    }
+                }
+
+
+                &-card-date {
+                    display: flex;
+                    column-gap: 20px;
+                    flex-direction: row;
+                    margin-bottom: 16px;
+
+                    .card-text-muted {
+                        font-family: Poppins;
+                        font-weight: 400;
+                        font-size: 12px;
+                        leading-trim: NONE;
+                        line-height: 18px;
+                        color: #909FBA;
+                        letter-spacing: -2%;
+                    }
+
+                    time {
+                        font-family: Poppins;
+                        font-weight: 600;
+                        font-size: 14px;
+                        leading-trim: NONE;
+                        line-height: 20px;
+                        letter-spacing: -2%;
+
+                        color: #172038;
+                    }
+
+
+                }
+            }
+
+
+            .footer {
+                flex-direction: column;
+
+                margin-bottom: 21px !important;
+
+                >.top-footer {
+                    margin-bottom: 15px !important;
+
+
+                    display: flex;
+                    column-gap: 53.5px;
+
+                    &.left-footer {
+                        img {
+                            width: 19.06513023376465;
+                            height: 16.299949645996094;
+                            top: 973px;
+                            left: 172.78px;
+                            angle: 0 deg;
+                            opacity: 1;
+                            border-width: 1.5px;
+                        }
+                    }
+
+                    &.right-footer {
+                        img {
+                            width: 20.376306533813477;
+                            height: 17;
+                            top: 973px;
+                            left: 258.45px;
+                            angle: 0 deg;
+                            opacity: 1;
+                            border-width: 1.5px;
+                        }
+
+
+                    }
+
+                    .number {
+                        font-family: Poppins;
+                        font-weight: 400;
+                        font-size: 14px;
+                        leading-trim: NONE;
+                        line-height: 18px;
+                        letter-spacing: -2%;
+                        color: #909FBA;
+
+                    }
+                }
+
+                .number-project {
+                    width: 32px;
+                    height: 32px;
+
+                    color: #909FBA;
+                    border-radius: 12px !important;
+                    padding: 7px 8px;
+                    background-color: #F5F6FC;
+                    margin-inline-start: -18px !important;
+                }
+            }
+
+            .dl-progress {
+                .value-progress {
+                    font-family: Open Sans;
+                    font-weight: 700;
+                    font-size: 14px;
+                    leading-trim: NONE;
+                    line-height: 20px;
+                    letter-spacing: 0%;
+                    text-align: right;
+                    color: #172038;
+
+                    margin-inline-start: 10px !important;
+                }
+            }
+
+        }
+
+    }
+
+}

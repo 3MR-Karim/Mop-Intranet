@@ -1,0 +1,1498 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intranet Dashboard</title>
+    <meta name="description" content="Dashboard internal page for company employees with quick links and analytics.">
+    <!-- Non-critical CSS -->
+    <link rel="stylesheet" href="../css/style.css" media="print" onload="this.media='all'">
+</head>
+
+<body>
+    <section class="dashboard-container">
+        <div class="row">
+            <div class="col-1">
+                <aside class="sidebar">
+                    <nav class="nav-menu" aria-label="Main sidebar navigation">
+                        <h2 class="visually-hidden">Main Navigation</h2>
+                        <a href="#home" data-target="home-page" class="logo mb-4 sidebar-toggle"
+                            aria-label="Go to Home Page">
+                            <img loading="lazy" src="../images/icons/logo.svg" alt="Digital Lab Logo" />
+                        </a>
+
+                        <a href="#home" data-target="home-page" class="nav-item active" aria-label="Home"
+                            aria-current="page">
+                            <img loading="lazy" src="../images/icons/home.svg" alt="Home Icon" />
+                        </a>
+
+                        <a data-target="percent-page" href="#percent-page" class="nav-item" aria-label="Offers">
+                            <img loading="lazy" src="../images/icons/Percent.svg" alt="Offers Section Icon" />
+                        </a>
+
+                        <a data-target="check-page" href="#check-page" class="nav-item" aria-label="Tasks">
+                            <img loading="lazy" src="../images/icons/Check.svg" alt="Tasks Section Icon" />
+                        </a>
+
+                        <a data-target="tag-page" href="#tag-page" class="nav-item" aria-label="Tags">
+                            <img loading="lazy" src="../images/icons/tag.svg" alt="Tags Section Icon" />
+                        </a>
+
+                        <a data-target="calendar-page" href="#calendar-page" class="nav-item" aria-label="Calendar">
+                            <img loading="lazy" src="../images/icons/Calendar.svg" alt="Calendar Icon" />
+                        </a>
+
+                        <a data-target="folder-page" href="#folder-page" class="nav-item" aria-label="Folders">
+                            <img loading="lazy" src="../images/icons/folder.svg" alt="Folders Section Icon" />
+                        </a>
+
+                        <a data-target="category-page" href="#category-page" class="nav-item" aria-label="Categories">
+                            <img loading="lazy" src="../images/icons/Category.svg" alt="Category Section Icon" />
+                        </a>
+
+                        <a data-target="settings-page" href="#settings-page" class="nav-item settings-btn"
+                            aria-label="Settings">
+                            <img loading="lazy" src="../images/icons/Setting.svg" alt="Settings Icon" />
+                        </a>
+                    </nav>
+                </aside>
+            </div>
+            <div class="col-11">
+                <div class="container-fluid">
+                    <div class="wrapper" id="wrapper">
+                        <div class="container position-relative">
+                            <header class="header d-flex align-items-center justify-content-between">
+                                <div class="container-fluid d-flex justify-content-between">
+                                    <nav aria-label="Main navigation">
+                                        <h2 class="visually-hidden">Main Dashboard Navigation</h2>
+                                        <ul class="navbar-nav align-items-center flex-row">
+                                            <li class="logo mb-4 toggle-sidebar d-md-block d-lg-none">
+                                                <img loading="lazy" src="../images/icons/logo.svg"
+                                                    alt="Digital Lab Logo" width="40" height="40" />
+                                            </li>
+                                            <li class="nav-item nav-theme">
+                                                <div class="theme-toggle">
+                                                    <div class="sun-box">
+                                                        <div class="sun"></div>
+                                                    </div>
+                                                    <div class="moon-box">
+                                                        <div class="moon"></div>
+                                                    </div>
+
+                                                    <div class="btn">
+                                                        <div class="btn__background">
+                                                            <div class="btn__face">
+                                                                <div class="btn__animation">
+                                                                    <span class="btn__eye-left open"></span>
+                                                                    <span class="btn__eye-right open"></span>
+                                                                    <span class="btn__mouth"></span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+
+                                            <li class="nav-item nav-weather">
+                                                <a class="nav-link" href="#"
+                                                    aria-label="Current temperature is 18 degrees Celsius">
+                                                    <img loading="lazy" src="../images/icons/degree.svg"
+                                                        alt="Temperature icon" width="20" height="20" />
+                                                    <span class="degree">18°C</span>
+                                                </a>
+                                            </li>
+
+
+                                            <li class="nav-item nav-accessibility">
+                                                <a class="nav-link" href="#" aria-label="Accessibility options">
+                                                    <img loading="lazy" src="../images/icons/accessibility.svg"
+                                                        alt="Accessibility" width="20" height="20" />
+                                                </a>
+                                            </li>
+
+
+                                            <li class="nav-item nav-search">
+                                                <div class="input-icon">
+                                                    <img loading="lazy" src="../images/icons/search.svg"
+                                                        alt="Search icon" />
+                                                    <label for="headerSearch-2" class="visually-hidden">Search the
+                                                        dashboard</label>
+
+                                                    <input aria-label="Search the dashboard" id="headerSearch-2"
+                                                        type="text" class="form-control" placeholder="Search" />
+                                                </div>
+                                            </li>
+
+
+                                            <li class="nav-item nav-culture">
+                                                <a class="nav-link" href="#" aria-label="Switch to Arabic language"
+                                                    lang="ar">العربية</a>
+                                            </li>
+
+
+                                            <li class="nav-item nav-notification">
+                                                <a class="nav-link" href="#" aria-label="No new notifications">
+                                                    <img loading="lazy" src="../images/icons/ring.svg"
+                                                        alt="Notification bell" />
+                                                </a>
+                                            </li>
+
+
+                                            <li class="nav-item nav-user">
+                                                <a class="nav-link" href="#" aria-label="User profile">
+                                                    <img loading="lazy" src="../images/icons/user.svg"
+                                                        alt="User avatar" />
+                                                </a>
+                                            </li>
+
+                                        </ul>
+                                    </nav>
+                                </div>
+                            </header>
+                        </div>
+                        <div class="page  active" id="home-page">
+                            <section class="announcement" aria-label="Announcements and Quick Actions">
+                                <div class="dl-slider dl-card">
+                                    <div class="owl-carousel owl-carousel-1 owl-one-item" role="region"
+                                        aria-roledescription="carousel" aria-label="Announcements Carousel"
+                                        aria-live="polite">
+                                        <div class="item" aria-label="Announcement: Welcome to the new intranet">
+                                            <img src="../images/bg/bg-page.png" alt="Description" fetchpriority="high">
+                                            <div class="container">
+                                                <div class="card">
+                                                    <div class="dl-badge">
+                                                        <span class="badge badge-title ">announcement</span>
+                                                    </div>
+                                                    <div class="card-body">
+                                                        <h2 class="card-title">
+                                                            Welcome! to the new intranet
+                                                        </h2>
+                                                        <p class="card-text">
+                                                            typesetting industry. Lorem ipsum has been the
+                                                            industry's standard.
+                                                            Lorem ipsum is simply dummy text of the printing and
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="item" aria-label="Announcement: Welcome to the new intranet">
+                                            <img src="../images/bg/bg-page.png" alt="Description" fetchpriority="high">
+                                            <div class="container">
+                                                <div class="card">
+                                                    <div class="dl-badge">
+                                                        <span class="badge badge-title">announcement</span>
+                                                    </div>
+                                                    <div class="card-body">
+                                                        <h2 class="card-title">
+                                                            Welcome! to the new intranet
+                                                        </h2>
+                                                        <p class="card-text">
+                                                            typesetting industry. Lorem ipsum has been the
+                                                            industry's standard.
+                                                            Lorem ipsum is simply dummy text of the printing and
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                </div>
+
+                                <div class="quick-actions">
+                                    <div class="container">
+                                        <div class="d-flex align-items-center  wrapper-title">
+                                            <h2 class="title">Quick Actions</h2>
+                                            <div id="customDots" role="tablist" aria-label="Carousel Dots"></div>
+                                        </div>
+
+                                        <!-- أزلنا role="list" لأنها ليست قائمة -->
+                                        <div class="actions-grid">
+                                            <!-- عنصر 1 -->
+                                            <a href="#offers" class="card action" role="button"
+                                                aria-label="View Offers and Promotions">
+                                                <div class="card-header">
+                                                    <img loading="lazy" class="card-img"
+                                                        src="../images/icons/offer-icon.svg"
+                                                        alt="Offers and Promotions Icon" />
+                                                </div>
+                                                <div class="card-body">
+                                                    <h3 class="card-title">Offers & Promotions</h3>
+                                                    <p class="card-text">Browse best price</p>
+                                                </div>
+                                            </a>
+
+                                            <!-- عنصر 2 -->
+                                            <a href="#organization" class="card action" role="button"
+                                                aria-label="View Organization Directory">
+                                                <div class="card-header">
+                                                    <img loading="lazy" class="card-img"
+                                                        src="../images/icons/offer-icon.svg"
+                                                        alt="Offers and Promotions Icon" />
+                                                </div>
+                                                <div class="card-body">
+                                                    <h3 class="card-title">Organization Directory</h3>
+                                                    <p class="card-text">View</p>
+                                                </div>
+                                            </a>
+
+                                            <!-- عنصر 3 -->
+                                            <a href="#projects" class="card action" role="button"
+                                                aria-label="View Projects and Tasks">
+                                                <div class="card-header">
+                                                    <img loading="lazy" class="card-img"
+                                                        src="../images/icons/offer-icon.svg"
+                                                        alt="Offers and Promotions Icon" />
+                                                </div>
+                                                <div class="card-body">
+                                                    <h3 class="card-title">Projects / Tasks</h3>
+                                                    <p class="card-text">View</p>
+                                                </div>
+                                            </a>
+
+                                            <!-- عنصر 4 -->
+                                            <a href="#knowledge" class="card action" role="button"
+                                                aria-label="View Knowledge Center">
+                                                <div class="card-header">
+                                                    <img loading="lazy" class="card-img"
+                                                        src="../images/icons/offer-icon.svg"
+                                                        alt="Offers and Promotions Icon" />
+                                                </div>
+                                                <div class="card-body">
+                                                    <h3 class="card-title">Knowledge Center</h3>
+                                                    <p class="card-text">View</p>
+                                                </div>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </section>
+
+                            <div class="dl-tabs">
+                                <div class="container">
+                                    <ul class="nav nav-tabs" id="categories-tabs" role="tablist">
+                                        <li class="nav-item">
+                                            <a class="nav-link active" id="home-tab-btn" data-bs-toggle="tab"
+                                                href="#home-tab" role="tab" aria-controls="home-tab"
+                                                aria-selected="true" rel="nofollow"
+                                                aria-label="Home section tab">home</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" id="social-tab-btn" data-bs-toggle="tab"
+                                                href="#social-tab" role="tab" aria-controls="social-tab"
+                                                aria-selected="false" rel="nofollow" aria-label="Events section tab">
+                                                Events</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" id="offers-tab-btn-1" data-bs-toggle="tab"
+                                                href="#offers-tab" role="tab" aria-controls="offers-tab"
+                                                aria-selected="false" rel="nofollow"
+                                                aria-label="Offers and promotions section tab">
+                                                offers & promotions
+                                            </a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link" id="organization-tab-btn" data-bs-toggle="tab"
+                                                href="#organization-tab" role="tab" aria-controls="organization-tab"
+                                                aria-selected="false" rel="nofollow"
+                                                aria-label="Organization directory section tab">
+                                                organization directory
+                                            </a>
+                                        </li>
+                                        <!-- projects / tasks tab -->
+                                        <li class="nav-item">
+                                            <a class="nav-link" id="projects-tab-btn" data-bs-toggle="tab"
+                                                href="#projects-tab" role="tab" aria-controls="projects-tab"
+                                                aria-selected="false" rel="nofollow"
+                                                aria-label="Projects and tasks section tab">
+                                                projects / tasks
+                                            </a>
+                                        </li>
+
+                                        <!-- event calendar tab -->
+                                        <li class="nav-item">
+                                            <a class="nav-link" id="event-tab-btn" data-bs-toggle="tab"
+                                                href="#event-tab" role="tab" aria-controls="event-tab"
+                                                aria-selected="false" rel="nofollow"
+                                                aria-label="Event calendar section tab">
+                                                event calendar
+                                            </a>
+                                        </li>
+                                        <!-- knowledge center tab -->
+                                        <li class="nav-item">
+                                            <a class="nav-link" id="knowledge-tab-btn" data-bs-toggle="tab"
+                                                href="#knowledge-tab" role="tab" aria-controls="knowledge-tab"
+                                                aria-selected="false" rel="nofollow"
+                                                aria-label="Knowledge center section tab">
+                                                knowledge center
+                                            </a>
+                                        </li>
+                                    </ul>
+
+                                    <div class="tab-content">
+                                        <!-- HOME TAB -->
+                                        <div class="dl-home  tab-pane" id="home-tab" role="tabpanel"
+                                            aria-labelledby="home-tab-btn">
+                                            <div class="row row-cols-1 row-cols-md-3">
+                                                <!-- =================== LEFT COLUMN =================== -->
+                                                <div class="col ps-0">
+                                                    <div class="left-card">
+                                                        <!-- استخدم heading وصفي عشان SEO -->
+                                                        <h3 class="text-title">Promotion</h3>
+
+                                                        <div class="card-wrapper">
+                                                            <!-- =================== CARD 1 =================== -->
+                                                            <div class="card">
+                                                                <div class="card-header">
+                                                                    <!-- alt وصفي يساعد Google و Screen Readers -->
+                                                                    <img loading="lazy" src="../images/card/Ritz.png"
+                                                                        alt="Ritz-Carlton hotel promotion"
+                                                                        class="card-img" />
+                                                                </div>
+                                                                <div class="card-body">
+                                                                    <h3 class="card-title">The Ritz-Carlton</h3>
+
+                                                                    <!-- استخدم aria-label لتوضيح التقييم -->
+                                                                    <div class="rating-container"
+                                                                        aria-label="Rating 4.1 out of 5 stars">
+                                                                        <div class="stars" role="img"
+                                                                            aria-label="4 out of 5 stars">
+                                                                            <i class="fas fa-star star"></i>
+                                                                            <i class="fas fa-star star"></i>
+                                                                            <i class="fas fa-star star"></i>
+                                                                            <i class="fas fa-star star"></i>
+                                                                            <i class="fas fa-star star empty"></i>
+                                                                        </div>
+                                                                        <span class="rating-number">4.1</span>
+                                                                    </div>
+
+                                                                    <!-- وصف المحتوى يساعد SEO -->
+                                                                    <p class="card-text-muted">Egyptian cuisine s.</p>
+                                                                    <p class="card-text">Family. 6 guests. 5 beds. 2
+                                                                        bath</p>
+                                                                </div>
+                                                            </div>
+
+                                                            <!-- =================== CARD 2 =================== -->
+                                                            <div class="card">
+                                                                <div class="card-header">
+                                                                    <img loading="lazy" src="../images/card/Ritz.png"
+                                                                        alt="Ritz-Carlton hotel promotion card"
+                                                                        class="card-img" />
+                                                                </div>
+                                                                <div class="card-body">
+                                                                    <h3 class="card-title">The Ritz-Carlton</h3>
+                                                                    <div class="rating-container"
+                                                                        aria-label="Rating 4.1 out of 5 stars">
+                                                                        <div class="stars" role="img"
+                                                                            aria-label="4 out of 5 stars">
+                                                                            <i class="fas fa-star star"></i>
+                                                                            <i class="fas fa-star star"></i>
+                                                                            <i class="fas fa-star star"></i>
+                                                                            <i class="fas fa-star star"></i>
+                                                                            <i class="fas fa-star star empty"></i>
+                                                                        </div>
+                                                                        <span class="rating-number">4.1</span>
+                                                                    </div>
+                                                                    <p class="card-text">Family suite for 6 guests, 5
+                                                                        beds, 2 bathrooms.</p>
+                                                                </div>
+                                                            </div>
+
+                                                            <!-- =================== CARD 3 =================== -->
+                                                            <div class="card">
+                                                                <div class="card-header">
+                                                                    <img loading="lazy" src="../images/card/Ritz.png"
+                                                                        alt="Luxury suite at the Ritz-Carlton hotel"
+                                                                        class="card-img" />
+                                                                </div>
+                                                                <div class="card-body">
+                                                                    <h3 class="card-title">The Ritz-Carlton</h3>
+                                                                    <div class="rating-container"
+                                                                        aria-label="Rating 4.1 out of 5 stars">
+                                                                        <div class="stars" role="img"
+                                                                            aria-label="4 out of 5 stars">
+                                                                            <i class="fas fa-star star"></i>
+                                                                            <i class="fas fa-star star"></i>
+                                                                            <i class="fas fa-star star"></i>
+                                                                            <i class="fas fa-star star"></i>
+                                                                            <i class="fas fa-star star empty"></i>
+                                                                        </div>
+                                                                        <span class="rating-number">4.1</span>
+                                                                    </div>
+
+                                                                    <p class="card-text">Spacious family room for 6
+                                                                        guests, 2 bathrooms.</p>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- =================== CENTER COLUMN =================== -->
+                                                <div class="col">
+                                                    <div class="center-card">
+                                                        <h3 class="text-title">Upcoming</h3>
+
+                                                        <div class="card-wrapper">
+                                                            <!-- CARD TEMPLATE: BIRTHDAY / EVENT -->
+                                                            <div class="card">
+                                                                <div class="wrapper-container">
+                                                                    <div class="card-header">
+                                                                        <!-- تأكد أن alt يصف الصورة -->
+                                                                        <img loading="lazy"
+                                                                            src="../images/persons/person-1.svg"
+                                                                            alt="Profile picture of Mark Hamil"
+                                                                            class="card-img" />
+                                                                    </div>
+                                                                    <div class="card-body">
+                                                                        <h3 class="card-title">Mark Hamil</h3>
+                                                                        <p class="card-date">March 22</p>
+                                                                    </div>
+                                                                </div>
+
+                                                                <div class="wrapper-box">
+                                                                    <a href="#" class="text-invetions"
+                                                                        aria-label="Send greeting to Mark Hamil">Send
+                                                                        greeting</a>
+                                                                    <img loading="lazy" src="../images/icons/cake.svg"
+                                                                        alt="Birthday cake icon" />
+                                                                </div>
+                                                            </div>
+
+                                                            <!-- تكرار نفس النمط لباقي الكروت -->
+                                                            <div class="card">
+                                                                <div class="wrapper-container">
+                                                                    <div class="card-header">
+                                                                        <img loading="lazy"
+                                                                            src="../images/persons/person-1.svg"
+                                                                            alt="Profile picture of Mark Hamil"
+                                                                            class="card-img" />
+                                                                    </div>
+                                                                    <div class="card-body">
+                                                                        <h3 class="card-title">Mark Hamil</h3>
+                                                                        <p class="card-date">March 22</p>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="wrapper-box">
+                                                                    <a href="#" class="text-invetions"
+                                                                        aria-label="Send greeting to Mark Hamil">Send
+                                                                        greeting</a>
+                                                                    <img loading="lazy" src="../images/icons/cake.svg"
+                                                                        alt="Birthday cake icon" />
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- =================== RIGHT COLUMN =================== -->
+                                                <div class="col">
+                                                    <div class="right-card">
+                                                        <h3 class="text-title">Events</h3>
+
+                                                        <div class="card-wrapper">
+                                                            <div class="calendar-container" aria-label="Event calendar">
+                                                                <div class="days-nav">
+                                                                    <!-- أزرار الأسهم بتحتاج aria-label عشان screen readers -->
+                                                                    <img class="arrow"
+                                                                        src="../images/icons/icon-arrow-events.svg"
+                                                                        id="prev" alt="Previous month" role="button"
+                                                                        tabindex="0" />
+                                                                    <div class="days" id="days" aria-live="polite">
+                                                                    </div>
+                                                                    <img class="arrow"
+                                                                        src="../images/icons/icon-arrow-events.svg"
+                                                                        id="next" alt="Next month" role="button"
+                                                                        tabindex="0" />
+                                                                </div>
+
+                                                                <div id="events" aria-live="polite"></div>
+
+                                                                <!-- EXAMPLE EVENT CARD -->
+                                                                <div class="card">
+                                                                    <div class="card-header">
+                                                                        <img src="../images/card/event-bg.png"
+                                                                            alt="Meeting background image"
+                                                                            class="card-img" />
+                                                                    </div>
+                                                                    <div class="card-body">
+                                                                        <h4 class="card-title">Hands-all Meeting</h4>
+                                                                        <p class="card-time">09:30 AM</p>
+
+                                                                        <!-- avatars -->
+                                                                        <div class="avatars" role="group"
+                                                                            aria-label="Attendees">
+                                                                            <img loading="lazy" class="card-img"
+                                                                                src="../images/persons/person-1.svg"
+                                                                                alt="Attendee: John Doe" />
+                                                                            <img loading="lazy" class="card-img"
+                                                                                src="../images/persons/person-1.svg"
+                                                                                alt="Attendee: Jane Doe" />
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- EVENTS TAB -->
+                                        <div class="tab-pane    fade" id="social-tab" role="tabpanel"
+                                            aria-labelledby="social-tab-btn" aria-label="Social media feed section">
+                                            <div class="offers-promotion">
+                                                <div class="container-fluid">
+                                                    <div class="row ">
+                                                        <!-- Main Feed -->
+                                                        <div class="col-lg-8 col-md-12 mb-4">
+                                                        </div>
+                                                        <!-- Sidebar -->
+                                                        <div class="col-lg-4 col-md-12">
+                                                            <div class="social-container">
+                                                                <!-- Who to Follow Section -->
+                                                                <div class="follow-section ">
+                                                                    <h2 class="follow-section-title">Who to follow
+                                                                    </h2>
+                                                                    <ul class="follow-list">
+                                                                        <li class="follow-item">
+                                                                            <img loading="lazy"
+                                                                                src="https://i.pravatar.cc/150?img=12"
+                                                                                alt="Profile picture of Mark Hamill"
+                                                                                class="follow-item-avatar">
+                                                                            <div class="follow-item-info">
+                                                                                <h3 class="follow-item-name">Mark
+                                                                                    Hamill</h3>
+                                                                                <p class="follow-item-role">HR
+                                                                                    Recruiter</p>
+                                                                            </div>
+                                                                            <a href="#" role="button"
+                                                                                aria-pressed="false"
+                                                                                aria-label="Follow Mark Hamill"
+                                                                                class="follow-item-btn">
+                                                                                <span>Follow</span>
+                                                                                <i class="fas fa-plus"
+                                                                                    aria-hidden="true"></i>
+                                                                            </a>
+                                                                        </li>
+
+                                                                    </ul>
+                                                                    <a href="#" role="button" class="show-more-btn"
+                                                                        aria-label="Show more suggested profiles">Show
+                                                                        more</a>
+
+                                                                </div>
+
+                                                                <!-- Direct Messages Section -->
+                                                                <div class="messages-section">
+                                                                    <h2 class="messages-section-title">Direct messages
+                                                                    </h2>
+                                                                    <ul class="message-list"
+                                                                        aria-label="List of your recent direct messages">
+                                                                        <li class="message-item"
+                                                                            onclick="openMessage(this)" tabindex="0"
+                                                                            role="button"
+                                                                            aria-label="Open message with Mark Hamill">
+                                                                            <img loading="lazy"
+                                                                                src="https://i.pravatar.cc/150?img=12"
+                                                                                alt="Profile picture of Mark Hamill"
+                                                                                class="message-item-avatar">
+                                                                            <div class="message-item-info">
+                                                                                <h3 class="follow-item-name">Mark Hamill
+                                                                                </h3>
+                                                                                <p class="follow-item-role">HR
+                                                                                    Recruiter</p>
+                                                                            </div>
+                                                                            <div class="message-icon">
+                                                                                <i class="far fa-comment-dots"
+                                                                                    aria-hidden="true"></i>
+                                                                            </div>
+                                                                        </li>
+                                                                    </ul>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- OFFERS TAB -->
+                                        <div class="tab-pane  " id="offers-tab" role="tabpanel"
+                                            aria-labelledby="offers-tab-btn-2">
+                                            <h3 class="title" role="heading" aria-level="2">Offers & Promotions
+                                                <span>(46)</span>
+                                            </h3>
+
+                                            <div
+                                                class="dl-form d-flex justify-content-between align-items-center flex-wrap gap-3 mb-4">
+                                                <!-- Search Bar -->
+                                                <div class="search-bar">
+                                                    <i class="fas fa-search"></i>
+                                                    <label for="searchInput" class="visually-hidden">Search the
+                                                        dashboard</label>
+
+                                                    <input name="search" aria-label="Search the dashboard" type="text"
+                                                        placeholder="Search..." id="searchInput">
+                                                </div>
+
+                                                <!-- Filters -->
+                                                <div class="dl-dropdown d-flex gap-4 p-3 bg-light">
+                                                    <div class="dropdown">
+                                                        <span class="text-secondary me-1">Type</span>
+                                                        <a class="dropdown-toggle fw-semibold text-dark text-decoration-none"
+                                                            href="#" role="button" data-bs-toggle="dropdown"
+                                                            aria-expanded="false" aria-haspopup="true"
+                                                            aria-label="Filter by type">
+                                                            All
+                                                        </a>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" href="#">Option 1</a></li>
+                                                            <li><a class="dropdown-item" href="#">Option 2</a></li>
+                                                            <li><a class="dropdown-item" href="#">Option 3</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                    <div class="dropdown">
+                                                        <span class="text-secondary me-1">Location</span>
+                                                        <a class="dropdown-toggle fw-semibold text-dark text-decoration-none"
+                                                            href="#" role="button" data-bs-toggle="dropdown"
+                                                            aria-expanded="false" aria-haspopup="true"
+                                                            aria-label="Filter by location">
+                                                            All
+                                                        </a>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" href="#">Cairo</a></li>
+                                                            <li><a class="dropdown-item" href="#">Alexandria</a></li>
+                                                            <li><a class="dropdown-item" href="#">Giza</a></li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Filter Buttons -->
+                                                <div class="d-flex gap-2 flex-wrap dl-filter">
+                                                    <a class="filter-btn" data-bs-toggle="modal"
+                                                        data-bs-target="#departmentModal" role="button"
+                                                        aria-label="Filter by department">
+                                                        <i class="fas fa-chevron-down"></i>
+                                                        <span>Department</span>
+                                                    </a>
+
+                                                    <a class="filter-btn-active" data-bs-toggle="modal"
+                                                        data-bs-target="#branchModal" role="button"
+                                                        aria-label="Filter options">
+                                                        filter
+                                                    </a>
+                                                </div>
+                                            </div>
+
+                                            <!-- Cards -->
+                                            <div class="dl-card">
+                                                <div class="row row-cols-4 row-cols-md-4 row-cols-sm-12">
+                                                    <div class="col">
+                                                        <div class="card" role="div"
+                                                            aria-label="Ritz Carlton Hotel offer">
+                                                            <img src="../images/card/Ritz.png"
+                                                                alt="Ritz Carlton Hotel exterior" class="card-img"
+                                                                loading="lazy">
+                                                            <div class="card-body">
+                                                                <h3 class="card-title">The Ritz-Carlton Hotel</h3>
+                                                                <div class="rating-container"
+                                                                    aria-label="Rating 4.1 out of 5 stars">
+                                                                    <div class="stars" role="img"
+                                                                        aria-label="4 out of 5 stars">
+                                                                        <i class="fas fa-star star"></i>
+                                                                        <i class="fas fa-star star"></i>
+                                                                        <i class="fas fa-star star"></i>
+                                                                        <i class="fas fa-star star"></i>
+                                                                        <i class="fas fa-star star empty"></i>
+                                                                    </div>
+                                                                    <span class="rating-number">4.1</span>
+                                                                </div>
+
+
+                                                                <p class="card-text">1.1 km from city centre</p>
+                                                                <p class="card-text-muted">1.1 km from city centre</p>
+                                                                <p class="card-text-info">Hosted by Ahmad Hosam</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col">
+                                                        <div class="card" role="div"
+                                                            aria-label="Ritz Carlton Hotel offer">
+                                                            <img src="../images/card/Ritz.png"
+                                                                alt="Ritz Carlton Hotel exterior" class="card-img"
+                                                                loading="lazy">
+                                                            <div class="card-body">
+                                                                <h3 class="card-title">The Ritz-Carlton Hotel</h3>
+                                                                <div class="rating-container"
+                                                                    aria-label="Rating 4.1 out of 5 stars">
+                                                                    <div class="stars" role="img"
+                                                                        aria-label="4 out of 5 stars">
+                                                                        <i class="fas fa-star star"></i>
+                                                                        <i class="fas fa-star star"></i>
+                                                                        <i class="fas fa-star star"></i>
+                                                                        <i class="fas fa-star star"></i>
+                                                                        <i class="fas fa-star star empty"></i>
+                                                                    </div>
+                                                                    <span class="rating-number">4.1</span>
+                                                                </div>
+
+
+                                                                <p class="card-text">1.1 km from city centre</p>
+                                                                <p class="card-text-muted">1.1 km from city centre</p>
+                                                                <p class="card-text-info">Hosted by Ahmad Hosam</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col">
+                                                        <div class="card" role="div"
+                                                            aria-label="Ritz Carlton Hotel offer">
+                                                            <img src="../images/card/Ritz.png"
+                                                                alt="Ritz Carlton Hotel exterior" class="card-img"
+                                                                loading="lazy">
+                                                            <div class="card-body">
+                                                                <h3 class="card-title">The Ritz-Carlton Hotel</h3>
+                                                                <div class="rating-container"
+                                                                    aria-label="Rating 4.1 out of 5 stars">
+                                                                    <div class="stars" role="img"
+                                                                        aria-label="4 out of 5 stars">
+                                                                        <i class="fas fa-star star"></i>
+                                                                        <i class="fas fa-star star"></i>
+                                                                        <i class="fas fa-star star"></i>
+                                                                        <i class="fas fa-star star"></i>
+                                                                        <i class="fas fa-star star empty"></i>
+                                                                    </div>
+                                                                    <span class="rating-number">4.1</span>
+                                                                </div>
+
+
+                                                                <p class="card-text">1.1 km from city centre</p>
+                                                                <p class="card-text-muted">1.1 km from city centre</p>
+                                                                <p class="card-text-info">Hosted by Ahmad Hosam</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+
+
+                                                    <div class="col">
+                                                        <div class="card" role="div"
+                                                            aria-label="Ritz Carlton Hotel offer">
+                                                            <img src="../images/card/Ritz.png"
+                                                                alt="Ritz Carlton Hotel exterior" class="card-img"
+                                                                loading="lazy">
+                                                            <div class="card-body">
+                                                                <h3 class="card-title">The Ritz-Carlton Hotel</h3>
+                                                                <div class="rating-container"
+                                                                    aria-label="Rating 4.1 out of 5 stars">
+                                                                    <div class="stars" role="img"
+                                                                        aria-label="4 out of 5 stars">
+                                                                        <i class="fas fa-star star"></i>
+                                                                        <i class="fas fa-star star"></i>
+                                                                        <i class="fas fa-star star"></i>
+                                                                        <i class="fas fa-star star"></i>
+                                                                        <i class="fas fa-star star empty"></i>
+                                                                    </div>
+                                                                    <span class="rating-number">4.1</span>
+                                                                </div>
+
+
+                                                                <p class="card-text">1.1 km from city centre</p>
+                                                                <p class="card-text-muted">1.1 km from city centre</p>
+                                                                <p class="card-text-info">Hosted by Ahmad Hosam</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <!-- ORGANIZATION TAB -->
+                                        <div class=" tab-pane  " id="organization-tab" role="tabpanel"
+                                            aria-labelledby="organization-tab-btn">
+                                            <div class="orgainzation">
+                                                <div class="container">
+                                                    <div class="dl-card">
+                                                        <div class="row row-cols-md-3">
+                                                            <div class="col ps-0">
+                                                                <div class="card" role="div"
+                                                                    aria-label="Ministry of Petroleum & Mineral Resources organization card">
+                                                                    <img src="../images/card/minsty.png"
+                                                                        alt="Ministry of Petroleum & Mineral Resources logo"
+                                                                        class="card-img">
+
+                                                                    <h3 class="card-title">Ministry of Petroleum &
+                                                                        Mineral Resources</h3>
+                                                                    <div class="card-custom bordered bg-sucess">
+                                                                        <div class="wrapper-info">
+                                                                            <div class="info-row">
+                                                                                <span class="info-label">Holding
+                                                                                    Name</span>
+                                                                                <span class="info-value">Arab
+                                                                                    Republic Egypt</span>
+                                                                            </div>
+                                                                            <div class="info-row">
+                                                                                <span class="info-label">Holding
+                                                                                    Name</span>
+                                                                                <span class="info-value">Arab
+                                                                                    Republic Egypt</span>
+                                                                            </div>
+                                                                        </div>
+
+                                                                        <div class="wrapper-info">
+
+                                                                            <div class="info-row">
+                                                                                <span class="info-label">Holding
+                                                                                    Name</span>
+                                                                                <span class="info-value">Arab
+                                                                                    Republic Egypt</span>
+                                                                            </div>
+
+
+
+
+                                                                        </div>
+                                                                        <a aria-label="Visit shalateen.com official website"
+                                                                            href="#" class="btn btn-view">
+                                                                            view details
+
+                                                                        </a>
+                                                                    </div>
+                                                                </div>
+
+                                                            </div>
+
+                                                            <div class="col">
+                                                                <div class="card" role="div"
+                                                                    aria-label="Ministry of Petroleum & Mineral Resources organization card">
+                                                                    <img src="../images/card/minsty.png"
+                                                                        alt="Ministry of Petroleum & Mineral Resources logo"
+                                                                        class="card-img">
+
+                                                                    <h3 class="card-title">Ministry of Petroleum &
+                                                                        Mineral Resources</h3>
+                                                                    <div class="card-custom bordered bg-sucess">
+                                                                        <div class="wrapper-info">
+                                                                            <div class="info-row">
+                                                                                <span class="info-label">Holding
+                                                                                    Name</span>
+                                                                                <span class="info-value">Arab
+                                                                                    Republic Egypt</span>
+                                                                            </div>
+                                                                            <div class="info-row">
+                                                                                <span class="info-label">Holding
+                                                                                    Name</span>
+                                                                                <span class="info-value">Arab
+                                                                                    Republic Egypt</span>
+                                                                            </div>
+                                                                        </div>
+
+                                                                        <div class="wrapper-info">
+
+                                                                            <div class="info-row">
+                                                                                <span class="info-label">Holding
+                                                                                    Name</span>
+                                                                                <span class="info-value">Arab
+                                                                                    Republic Egypt</span>
+                                                                            </div>
+
+
+
+
+                                                                        </div>
+                                                                        <a aria-label="Visit shalateen.com official website"
+                                                                            href="#" class="btn btn-view">
+                                                                            view details
+
+                                                                        </a>
+                                                                    </div>
+                                                                </div>
+
+                                                            </div>
+                                                            <div class="col ">
+                                                                <div class="card" role="div"
+                                                                    aria-label="Ministry of Petroleum & Mineral Resources organization card">
+                                                                    <img src="../images/card/minsty.png"
+                                                                        alt="Ministry of Petroleum & Mineral Resources logo"
+                                                                        class="card-img">
+
+                                                                    <h3 class="card-title">Ministry of Petroleum &
+                                                                        Mineral Resources</h3>
+                                                                    <div class="card-custom bordered bg-sucess">
+                                                                        <div class="wrapper-info">
+                                                                            <div class="info-row">
+                                                                                <span class="info-label">Holding
+                                                                                    Name</span>
+                                                                                <span class="info-value">Arab
+                                                                                    Republic Egypt</span>
+                                                                            </div>
+                                                                            <div class="info-row">
+                                                                                <span class="info-label">Holding
+                                                                                    Name</span>
+                                                                                <span class="info-value">Arab
+                                                                                    Republic Egypt</span>
+                                                                            </div>
+                                                                        </div>
+
+                                                                        <div class="wrapper-info">
+
+                                                                            <div class="info-row">
+                                                                                <span class="info-label">Holding
+                                                                                    Name</span>
+                                                                                <span class="info-value">Arab
+                                                                                    Republic Egypt</span>
+                                                                            </div>
+
+
+
+
+                                                                        </div>
+                                                                        <a aria-label="Visit shalateen.com official website"
+                                                                            href="#" class="btn btn-view">
+                                                                            view details
+
+                                                                        </a>
+                                                                    </div>
+                                                                </div>
+
+                                                            </div>
+
+
+                                                        </div>
+
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                        <!-- PROJECTS TAB -->
+                                        <div class="tab-pane " id="projects-tab" role="tabpanel"
+                                            aria-labelledby="projects-tab-btn">
+                                            <div class="dl-title">
+                                                <h3 class="title">projects</h3>
+                                                <p class="text">A board to keep track of project status.</p>
+
+
+                                            </div>
+
+                                            <div class="dl-card ">
+                                                <div class="row row-cols-lg-4 row-cols-md-2 rows-cols-sm-1">
+                                                    <div class="col ps-0">
+                                                        <div class="card">
+                                                            <div class="wrapper d-flex flex-row row-reverse">
+                                                                <div class="card-body flex-column d-flex">
+                                                                    <h3 class="card-title">
+                                                                        project project
+                                                                    </h3>
+                                                                    <p class="card-text">
+                                                                        desing weekly
+                                                                    </p>
+                                                                </div>
+                                                                <div class="dl-badge">
+                                                                    <span class="badge badge-pending">pending</span>
+                                                                </div>
+
+                                                            </div>
+                                                            <div class="wrapper-card-date d-flex flex-row ">
+                                                                <div class="d-flex flex-column">
+                                                                    <h6 class="card-text-muted">
+                                                                        start date
+                                                                    </h6>
+                                                                    <time datetime="">27 Oct, 2023</time>
+                                                                </div>
+                                                                <div class="d-flex flex-column">
+                                                                    <h6 class="card-text-muted">
+                                                                        start date
+                                                                    </h6>
+                                                                    <time datetime="">27 Oct, 2023</time>
+                                                                </div>
+                                                            </div>
+
+                                                            <div class="footer">
+                                                                <div class="d-flex flex-row top-footer">
+                                                                    <div class="left-footer">
+                                                                        <img loading="lazy"
+                                                                            src="../images/icons/link.svg" alt="" />
+                                                                        <span class="number">12</span>
+                                                                    </div>
+                                                                    <div class="right-footer">
+                                                                        <img loading="lazy"
+                                                                            src="../images/icons/chat.svg"
+                                                                            alt="Comments icon" />
+
+                                                                        <span class="number ">12</span>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="avatars">
+                                                                    <img loading="lazy" class="card-img" loading="lazy"
+                                                                        src="../images/persons/person-1.svg"
+                                                                        alt="Team member profile image" />
+
+
+                                                                    <img loading="lazy" class="card-img"
+                                                                        src="../images/persons/person-1.svg"
+                                                                        alt="Team member profile image" />
+
+                                                                    <img loading="lazy" class="card-img"
+                                                                        src="../images/persons/person-1.svg"
+                                                                        alt="Team member profile image" />
+
+                                                                    <img loading="lazy" class="card-img"
+                                                                        src="../images/persons/person-1.svg"
+                                                                        alt="Team member profile image" />
+
+                                                                    <span class="number number-project">5+</span>
+                                                                </div>
+                                                            </div>
+                                                            <div class="dl-progress">
+                                                                <h6>
+                                                                    tasks
+                                                                </h6>
+                                                                <div class="d-flex align-items-center">
+                                                                    <div class="progress" role="progressbar"
+                                                                        aria-label="Animated striped example"
+                                                                        aria-valuenow="75" aria-valuemin="0"
+                                                                        aria-valuemax="100" ">
+                                                <div class=" progress-bar progress-bar-striped progress-bar-animated">
+
+                                                                    </div>
+
+                                                                </div>
+                                                                <span class="value-progress">1/4</span>
+                                                            </div>
+
+
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <div class="col ">
+                                                    <div class="card">
+                                                        <div class="wrapper d-flex flex-row row-reverse">
+                                                            <div class="card-body flex-column d-flex">
+                                                                <h3 class="card-title">
+                                                                    project project
+                                                                </h3>
+                                                                <p class="card-text">
+                                                                    desing weekly
+                                                                </p>
+                                                            </div>
+                                                            <div class="dl-badge">
+                                                                <span class="badge">pending</span>
+                                                            </div>
+
+                                                        </div>
+                                                        <div class="wrapper-card-date d-flex flex-row ">
+                                                            <div class="d-flex flex-column">
+                                                                <h6 class="card-text-muted">
+                                                                    start date
+                                                                </h6>
+                                                                <time datetime="">27 Oct, 2023</time>
+                                                            </div>
+                                                            <div class="d-flex flex-column">
+                                                                <h6 class="card-text-muted">
+                                                                    start date
+                                                                </h6>
+                                                                <time datetime="">27 Oct, 2023</time>
+                                                            </div>
+                                                        </div>
+
+                                                        <div class="footer">
+                                                            <div class="d-flex flex-row top-footer">
+                                                                <div class="left-footer">
+                                                                    <img loading="lazy" src="../images/icons/link.svg"
+                                                                        alt="" />
+                                                                    <span class="number">12</span>
+                                                                </div>
+                                                                <div class="right-footer">
+                                                                    <img loading="lazy" src="../images/icons/chat.svg"
+                                                                        alt="Comments icon" />
+
+                                                                    <span class="number">12</span>
+                                                                </div>
+                                                            </div>
+                                                            <div class="avatars">
+                                                                <img loading="lazy" class="card-img" loading="lazy"
+                                                                    src="../images/persons/person-1.svg"
+                                                                    alt="Team member profile image" />
+
+
+                                                                <img loading="lazy" class="card-img"
+                                                                    src="../images/persons/person-1.svg"
+                                                                    alt="Team member profile image" />
+
+                                                                <img loading="lazy" class="card-img"
+                                                                    src="../images/persons/person-1.svg"
+                                                                    alt="Team member profile image" />
+
+                                                                <img loading="lazy" class="card-img"
+                                                                    src="../images/persons/person-1.svg"
+                                                                    alt="Team member profile image" />
+
+                                                                <span class="number number-project">5+</span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="dl-progress">
+                                                            <h6>
+                                                                tasks
+                                                            </h6>
+                                                            <div class="d-flex align-items-center">
+                                                                <div class="progress" role="progressbar"
+                                                                    aria-label="Animated striped example"
+                                                                    aria-valuenow="75" aria-valuemin="0"
+                                                                    aria-valuemax="100" ">
+                                                <div class=" progress-bar progress-bar-striped progress-bar-animated">
+
+                                                                </div>
+
+                                                            </div>
+                                                            <span class="value-progress">1/4</span>
+                                                        </div>
+
+
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col ">
+                                                <div class="card">
+                                                    <div class="wrapper d-flex flex-row row-reverse">
+                                                        <div class="card-body flex-column d-flex">
+                                                            <h3 class="card-title">
+                                                                project project
+                                                            </h3>
+                                                            <p class="card-text">
+                                                                desing weekly
+                                                            </p>
+                                                        </div>
+                                                        <div class="dl-badge">
+                                                            <span class="badge">pending</span>
+                                                        </div>
+
+                                                    </div>
+                                                    <div class="wrapper-card-date d-flex flex-row ">
+                                                        <div class="d-flex flex-column">
+                                                            <h6 class="card-text-muted">
+                                                                start date
+                                                            </h6>
+                                                            <time datetime="">27 Oct, 2023</time>
+                                                        </div>
+                                                        <div class="d-flex flex-column">
+                                                            <h6 class="card-text-muted">
+                                                                start date
+                                                            </h6>
+                                                            <time datetime="">27 Oct, 2023</time>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="footer">
+                                                        <div class="d-flex flex-row top-footer">
+                                                            <div class="left-footer">
+                                                                <img loading="lazy" src="../images/icons/link.svg"
+                                                                    alt="" />
+                                                                <span class="number">12</span>
+                                                            </div>
+                                                            <div class="right-footer">
+                                                                <img loading="lazy" src="../images/icons/chat.svg"
+                                                                    alt="Comments icon" />
+
+                                                                <span class="number">12</span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="avatars">
+                                                            <img loading="lazy" class="card-img" loading="lazy"
+                                                                src="../images/persons/person-1.svg"
+                                                                alt="Team member profile image" />
+
+
+                                                            <img loading="lazy" class="card-img"
+                                                                src="../images/persons/person-1.svg"
+                                                                alt="Team member profile image" />
+
+                                                            <img loading="lazy" class="card-img"
+                                                                src="../images/persons/person-1.svg"
+                                                                alt="Team member profile image" />
+
+                                                            <img loading="lazy" class="card-img"
+                                                                src="../images/persons/person-1.svg"
+                                                                alt="Team member profile image" />
+
+                                                            <span class="number">5+</span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="dl-progress">
+                                                        <h6>
+                                                            tasks
+                                                        </h6>
+                                                        <div class="d-flex align-items-center">
+                                                            <div class="progress" role="progressbar"
+                                                                aria-label="Animated striped example" aria-valuenow="75"
+                                                                aria-valuemin="0" aria-valuemax="100" ">
+                                                <div class=" progress-bar progress-bar-striped progress-bar-animated">
+
+                                                            </div>
+
+                                                        </div>
+                                                        <span class="value-progress">1/4</span>
+                                                    </div>
+
+
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="col ">
+                                            <div class="card">
+                                                <div class="wrapper d-flex flex-row row-reverse">
+                                                    <div class="card-body flex-column d-flex">
+                                                        <h3 class="card-title">
+                                                            project project
+                                                        </h3>
+                                                        <p class="card-text">
+                                                            desing weekly
+                                                        </p>
+                                                    </div>
+                                                    <div class="dl-badge">
+                                                        <span class="badge">pending</span>
+                                                    </div>
+
+                                                </div>
+                                                <div class="wrapper-card-date d-flex flex-row ">
+                                                    <div class="d-flex flex-column">
+                                                        <h6 class="card-text-muted">
+                                                            start date
+                                                        </h6>
+                                                        <time datetime="">27 Oct, 2023</time>
+                                                    </div>
+                                                    <div class="d-flex flex-column">
+                                                        <h6 class="card-text-muted">
+                                                            start date
+                                                        </h6>
+                                                        <time datetime="">27 Oct, 2023</time>
+                                                    </div>
+                                                </div>
+
+                                                <div class="footer">
+                                                    <div class="d-flex flex-row top-footer">
+                                                        <div class="left-footer">
+                                                            <img loading="lazy" src="../images/icons/link.svg" alt="" />
+                                                            <span class="number">12</span>
+                                                        </div>
+                                                        <div class="right-footer">
+                                                            <img loading="lazy" src="../images/icons/chat.svg"
+                                                                alt="Comments icon" />
+
+                                                            <span class="number">12</span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="avatars">
+                                                        <img loading="lazy" class="card-img" loading="lazy"
+                                                            src="../images/persons/person-1.svg"
+                                                            alt="Team member profile image" />
+
+
+                                                        <img loading="lazy" class="card-img"
+                                                            src="../images/persons/person-1.svg"
+                                                            alt="Team member profile image" />
+
+                                                        <img loading="lazy" class="card-img"
+                                                            src="../images/persons/person-1.svg"
+                                                            alt="Team member profile image" />
+
+                                                        <img loading="lazy" class="card-img"
+                                                            src="../images/persons/person-1.svg"
+                                                            alt="Team member profile image" />
+
+                                                        <span class="number">5+</span>
+                                                    </div>
+                                                </div>
+                                                <div class="dl-progress">
+                                                    <h6>
+                                                        tasks
+                                                    </h6>
+                                                    <div class="d-flex align-items-center">
+                                                        <div class="progress" role="progressbar"
+                                                            aria-label="Animated striped example" aria-valuenow="75"
+                                                            aria-valuemin="0" aria-valuemax="100" ">
+                                                <div class=" progress-bar progress-bar-striped progress-bar-animated">
+
+                                                        </div>
+
+                                                    </div>
+                                                    <span class="value-progress">1/4</span>
+                                                </div>
+
+
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+
+                                </div>
+
+
+                            </div>
+                        </div>
+
+                        <!-- EVENT CALENDAR TAB -->
+                        <div class="tab-pane " id="event-tab" role="tabpanel" aria-labelledby="event-tab-btn">
+
+                        </div>
+
+                        <!-- KNOWLEDGE CENTER TAB -->
+                        <div class="tab-pane   show fade active    knowledge" id="knowledge-tab" role="tabpanel"
+                            aria-labelledby="knowledge-tab-btn-1">
+                            <h2 class="title">
+                                all files
+                            </h2>
+                            <div class="dl-card">
+                                <div class="row row-cols-1 row-cols-md-3  row-md">
+                                    <div class="col ps-0">
+                                        <div class="card">
+                                            <div class="card-wrapper d-flex flex-row">
+                                                <div class="dl-badge">
+                                                    <span class="badge badge-file">
+                                                        <img loading="lazy" src="../images/icons/folde-pink.svg"
+                                                            alt="" />
+                                                    </span>
+                                                </div>
+
+                                                <div class="card-body d-flex flex-column align-items-start">
+                                                    <h3 class="card-title">
+                                                        documetn
+                                                    </h3>
+                                                    <p class="card-date">
+                                                        Sep 25, 2023, 13:25 PM
+                                                    </p>
+                                                </div>
+                                            </div>
+
+                                            <div class="dl-box">
+                                                <div class="box-shared d-flex flex-column align-items-start">
+                                                    <h6 class="card-title">
+                                                        shared
+                                                    </h6>
+                                                    <div class="avatars">
+                                                        <img loading="lazy" class="card-img" loading="lazy"
+                                                            src="../images/persons/person-1.svg"
+                                                            alt="Team member profile image" />
+
+
+                                                        <img loading="lazy" class="card-img"
+                                                            src="../images/persons/person-1.svg"
+                                                            alt="Team member profile image" />
+
+                                                        <img loading="lazy" class="card-img"
+                                                            src="../images/persons/person-1.svg"
+                                                            alt="Team member profile image" />
+
+                                                        <img loading="lazy" class="card-img"
+                                                            src="../images/persons/person-1.svg"
+                                                            alt="Team member profile image" />
+
+                                                        <span class="number number-user">5+</span>
+                                                    </div>
+                                                </div>
+
+                                                <div class="box-files d-flex flex-column align-items-start">
+                                                    <h6 class="card-title">
+                                                        inside files
+                                                    </h6>
+
+                                                    <span class="number number-knowlge">499</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col ">
+                                        <div class="card">
+                                            <div class="card-wrapper d-flex flex-row">
+                                                <div class="dl-badge">
+                                                    <span class="badge">
+                                                        <img loading="lazy" src="../images/icons/folde-pink.svg"
+                                                            alt="" />
+                                                    </span>
+                                                </div>
+
+                                                <div class="card-body d-flex flex-column align-items-start">
+                                                    <h3 class="card-title">
+                                                        documetn
+                                                    </h3>
+                                                    <p class="card-date">
+                                                        Sep 25, 2023, 13:25 PM
+                                                    </p>
+                                                </div>
+                                            </div>
+
+                                            <div class="d-flex">
+                                                <div class="box-shared d-flex flex-column align-items-start">
+                                                    <h6 class="card-title">
+                                                        shared
+                                                    </h6>
+                                                    <div class="avatars">
+                                                        <img loading="lazy" class="card-img"
+                                                            src="../images/persons/person-1.svg" alt="" />
+                                                        <img loading="lazy" class="card-img"
+                                                            src="../images/persons/person-1.svg" alt="" />
+                                                        <img loading="lazy" class="card-img"
+                                                            src="../images/persons/person-1.svg" alt="" />
+                                                        <img loading="lazy" class="card-img"
+                                                            src="../images/persons/person-1.svg" alt="" />
+                                                        <img loading="lazy" class="card-img"
+                                                            src="../images/persons/person-1.svg" alt="" />
+                                                        <span class="number">5+</span>
+                                                    </div>
+                                                </div>
+
+                                                <div class="box-files d-flex flex-column align-items-start">
+                                                    <h6 class="card-title">
+                                                        inside files
+                                                    </h6>
+
+                                                    <span class="number">499</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        </div>
+        </div>
+        </div>
+        </div>
+
+    </section>
+
+    <!-- Scripts loaded with defer -->
+
+    <script defer src="../lib/jquery/jquery.min.js"></script>
+    <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.10/index.global.min.js'></script>
+    <script defer src="../lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script defer src="../lib/counterup/jquery.waypoints.min.js"></script>
+    <script defer src="../lib/counterup/jquery.counterup.min.js"></script>
+    <script defer src="../lib/owl-carousel/js/owl.carousel.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js"></script>
+    <script defer src="../js/site.js"></script>
+
+</body>
+
+</html>

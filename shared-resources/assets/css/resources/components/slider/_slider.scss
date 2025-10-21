@@ -1,0 +1,66 @@
+.#{$variable-prefix}slider {
+
+  & .owl-carousel {
+    position: unset;
+  }
+
+  @import "owl/owl";
+}
+
+@import "./home-slider/home-slider";
+@import "./certification-slider/certification-slider";
+
+// LTR and RTL Support
+// LTR
+.ltr {
+  & .owl-carousel {
+
+    &.owl-carousel-1 {
+      & .owl-nav {
+        & button {
+          &.owl-prev {
+            left: 0;
+            border-radius: 0 6px 6px 0;
+          }
+
+          &.owl-next {
+            right: 0;
+            border-radius: 6px 0 0 6px;
+          }
+        }
+      }
+    }
+  }
+}
+
+//RTL
+.rtl {
+  & .#{$variable-prefix}slider {
+    & .owl-carousel {
+
+      & .owl-nav {
+        & button {
+          & i {
+            transform: rotateY(180deg);
+          }
+        }
+      }
+
+      &.owl-carousel-1 {
+        & .owl-nav {
+          & button {
+            &.owl-prev {
+              right: 0;
+              border-radius: 6px 0 0 6px;
+            }
+
+            &.owl-next {
+              left: 0;
+              border-radius: 0 6px 6px 0;
+            }
+          }
+        }
+      }
+    }
+  }
+}

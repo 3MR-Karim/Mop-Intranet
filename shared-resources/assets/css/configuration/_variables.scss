@@ -1,0 +1,37 @@
+﻿// Prefix for :root CSS Variables
+$variable-prefix: dl- !default;
+$prefix: $variable-prefix !default;
+
+// Global Variables
+// Font Variables
+$font-family: "Poppins" !default;
+$font-family-ar: "Cairo" !default;
+$font-awesome: "Font Awesome 6 Pro" !default;
+
+// Bathes
+// Local
+$fontawesome-path: "../lib/fontawesome/webfonts/" !default;
+$fontfamily-path: "../fonts/" !default;
+$font-extintion: ".woff2" !default;
+$icons-folder: "../images/icons/" !default;
+$bg-folder: "../images/bg/" !default;
+
+// Deploy
+// $icons-folder: "/o/eog-resources/images/icons/" !default;
+// $bg-folder: "/o/eog-resources/images/bg/" !default;
+
+// Gray Color Variables
+$white: #fff !default;
+$black: #000 !default;
+
+//shadow-color
+// ##Need To Check
+// Color Variables
+$default: var(--primary) !default;
+
+$colors: (
+  "black": $black,
+  "white": $white,
+
+  ) !default;
+// scss-docs-end colors-map

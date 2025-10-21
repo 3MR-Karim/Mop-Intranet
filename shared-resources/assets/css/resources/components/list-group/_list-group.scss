@@ -1,0 +1,7 @@
+.#{$variable-prefix}list-group {
+    & .list-group-item {
+        background-color: transparent;
+        border: none;
+    }
+
+}

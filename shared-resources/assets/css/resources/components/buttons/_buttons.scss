@@ -1,0 +1,80 @@
+.#{$variable-prefix}btn {
+
+  &:hover,
+  &:focus {}
+
+  &[disabled],
+  &.disabled {
+    opacity: 0.3;
+    pointer-events: none;
+    cursor: not-allowed !important;
+  }
+
+  &.active {
+    border: none;
+  }
+
+  & img {
+    width: 24px !important;
+    height: 24px;
+    display: unset !important;
+  }
+
+  & i,
+  & img {
+    margin: 0 5px;
+  }
+}
+
+.rtl {
+  & .#{$variable-prefix}btn {
+    & i {
+      &.fa-arrow-right {
+        transform: rotateY(180deg);
+      }
+    }
+  }
+}
+
+
+// System Buttons
+@import "./system/system";
+
+.btn-view-more {
+  @include default-pro;
+  width: 187px;
+  height: 56px;
+  border-radius: 40px;
+  background-color: var(--dl-white);
+  box-shadow: 0px 4px 20px 0px #0000001f;
+  color: $black;
+  text-align: center;
+  text-transform: capitalize;
+  @include font(18px, 600, $font-family, 24px);
+}
+
+.btn-view-more-3 {
+  background: #ba141a;
+  color: var(--dl-white);
+  width: 150px;
+  height: 50px;
+  border-radius: 16px;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 24px;
+  font-family: "Poppins", sans-serif;
+  margin-bottom: 10px;
+  margin-top: 42px;
+}
+
+.btn-download {
+  @include font(14px, 600, $font-family, 24px);
+  color: #415466;
+  border: 1px solid #d9d9d9;
+
+  img {
+    width: 12px;
+    height: 20px;
+    margin-inline-end: 5px;
+  }
+}

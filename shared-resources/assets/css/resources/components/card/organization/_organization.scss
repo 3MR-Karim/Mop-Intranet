@@ -1,0 +1,72 @@
+#organization-tab {
+    .container {
+        padding-inline-start: 0;
+    }
+
+    .orgainzation {
+
+        .dl-card {
+            .card {
+                border-radius: 16px;
+                padding: 25px 28px 23px !important;
+                box-shadow: 0px 0px 5px 0px #88A5BF33 !important;
+
+                background: #FFFFFF !important;
+
+
+
+                .card-img {
+
+                    margin-bottom: 13px;
+                    width: 304px !important;
+                    height: 86px !important;
+
+                }
+
+                .card-title {
+                    width: 263px;
+                    @include line-clamp(2);
+                    color: #000;
+                    @include font(16px, 500, "", 24px);
+                    margin-bottom: 8px;
+                }
+            }
+        }
+
+    }
+
+    .btn {
+        &-view {
+
+            @include font(14px, 600, "", 29px);
+
+            color: #772ED3;
+            text-align: right !important;
+            width: 100%;
+
+        }
+    }
+}
+
+.wrapper-info {
+    display: flex;
+    column-gap: 54px;
+
+    .info-row {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 6px;
+
+        .info-label {
+            color: #909FBA;
+            @include font(14px, 400, "", 28px);
+        }
+
+        .info-value {
+            color: #111111;
+            @include font(14px, 400, "", 20px)
+        }
+
+
+    }
+}
